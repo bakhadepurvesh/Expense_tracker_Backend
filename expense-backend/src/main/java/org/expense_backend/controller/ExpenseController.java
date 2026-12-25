@@ -9,10 +9,6 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/expenses")
-@CrossOrigin(origins = {
-        "http://localhost:5173",
-        "https://purveshexpense-xi.vercel.app"
-})
 public class ExpenseController {
 
     private final ExpenseService service;

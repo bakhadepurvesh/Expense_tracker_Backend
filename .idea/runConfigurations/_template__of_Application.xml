@@ -1,0 +1,15 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="true" type="Application" factoryName="Application">
+    <envs>
+      <env name="HOST" value="gateway01.ap-northeast-1.prod.aws.tidbcloud.com" />
+      <env name="PORT" value="4000" />
+      <env name="USERNAME" value="34D12gY4Bn3hKDp.root" />
+      <env name="PASSWORD" value="MHtz8fNKgUSgnHUd" />
+      <env name="DATABASE" value="expense_tracker" />
+    </envs>
+    <module name="expense-backend" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
