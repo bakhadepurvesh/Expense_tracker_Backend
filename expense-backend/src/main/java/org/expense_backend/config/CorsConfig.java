@@ -18,11 +18,11 @@ public class CorsConfig {
 
                 registry.addMapping("/**")
                         .allowedOrigins(
-                            "https://purveshexpense-xi.vercel.app"
+                                "https://purveshexpense-xi.vercel.app"
                         )
                         .allowedMethods(
-                            "GET", "POST", "PUT",
-                            "DELETE", "OPTIONS"
+                                "GET", "POST", "PUT",
+                                "DELETE", "OPTIONS"
                         )
                         .allowedHeaders("*");
             }

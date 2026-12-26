@@ -17,21 +17,25 @@ public class ExpenseController {
         this.service = service;
     }
 
+    // Add New Expense
     @PostMapping
     public Expense addExpense(@RequestBody Expense expense) {
         return service.addExpense(expense);
     }
 
+    // Get All Expenses
     @GetMapping
     public List<Expense> getAllExpenses() {
         return service.getAllExpenses();
     }
 
+    // Get Expense By ID
     @GetMapping("/{id}")
     public Expense getExpense(@PathVariable Long id) throws Throwable {
         return service.getExpenseById(id);
     }
 
+    // Update Expense
     @PutMapping("/{id}")
     public Expense updateExpense(
             @PathVariable Long id,
@@ -40,9 +44,12 @@ public class ExpenseController {
         return service.updateExpense(id, expense);
     }
 
+    // Delete Expense
     @DeleteMapping("/{id}")
     public String deleteExpense(@PathVariable Long id) {
+
         service.deleteExpense(id);
+
         return "Transaction deleted successfully";
     }
 }
